@@ -1,0 +1,8 @@
+/* Minimal reset — brand styles live in App.css */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; }
+#root { min-height: 100dvh; }
+img, video { max-width: 100%; display: block; }
+button { font: inherit; cursor: pointer; }
+a { text-decoration: none; }
